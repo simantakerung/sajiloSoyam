@@ -1,0 +1,11 @@
+<resources>
+    <!-- THE WALLPAPER FIX: a Wallpaper theme with a transparent window, so the system wallpaper is shown behind the launcher -->
+    <style name="Theme.Sajilo" parent="android:Theme.Material.Wallpaper.NoTitleBar">
+        <item name="android:windowShowWallpaper">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+</resources>
